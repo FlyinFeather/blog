@@ -13,6 +13,7 @@ title: 【书摘】智慧的疆界
 tags:
   - 读书
   - AI
+  - ob
 share: "true"
 excerpt: 这是一部对人工智能充满敬畏之心的匠心之作，从奠基人物、历史事件、学术理论、研究成果、技术应用等5个维度，全面讲解了人工智能这个学科的全貌、能解决什么问题、面临怎样的困难、尝试过哪些努力、取得过多少成绩、未来将向何方发展。
 thumbnail-img: https://cdn.weread.qq.com/weread/cover/92/YueWen_23637052/t6_YueWen_23637052.jpg
