@@ -12,7 +12,7 @@
 # Name of website
 title: 翠翔羽翥
 title-img: "/assets/img/YinZhang.png"
-future: true
+# future: true
 
 # Your name to show in the footer
 author: FlyinFeather
