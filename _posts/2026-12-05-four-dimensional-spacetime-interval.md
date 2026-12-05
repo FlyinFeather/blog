@@ -3,7 +3,7 @@ layout: post
 date: 2026-12-05
 author: ©XYZ
 slug: four-dimensional-spacetime-interval
-title: 身驰六合犹自驻，心凝四时独恒流
+title: 身驰六合犹自驻 心凝四时独恒流
 subtitle: ——相对论四维时空间隔不变量感悟
 categories: 勇者不惧
 tags:
